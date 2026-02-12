@@ -1,0 +1,36 @@
+class Human:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+        self.mood = 50  # настрій від 0 до 100
+
+    def play_with_pet(self, pet):
+        print(f"{self.name} грає з {pet.name}")
+        self.mood += 10
+        pet.happiness += 15
+
+    def info(self):
+        print(f"Ім'я: {self.name}, Вік: {self.age}, Настрій: {self.mood}")
+
+
+class Pet:
+    def __init__(self, name):
+        self.name = name
+        self.happiness = 50  # счастье от 0 до 100
+
+
+    def info(self):
+        print(f"Кличка: {self.name}, Настрій: {self.happiness}")
+
+
+# Симуляция
+human1 = Human("Mike", 18)
+pet1 = Pet("Bob")
+
+human1.info()
+pet1.info()
+
+human1.play_with_pet(pet1)
+
+human1.info()
+pet1.info()
